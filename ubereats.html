@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js" integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+      
+        nav{
+            display: flex;
+            justify-content: space-between;
+           
+          
+            position: sticky;
+            top: 0;
+
+        }
+      
+        .parent{
+            display: flex;
+            align-items: center;
+            margin: 10px;
+         
+            
+        }
+       .logo {
+            width: 50px;
+            height: 30px;
+            margin-left: 30px;
+        }
+
+        .parent1{
+
+             display: flex;
+            margin: 50px;
+            justify-content: space-around;
+            align-items: center;
+        }
+        
+        
+        .link {
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            font-weight: bolder;
+            margin-right: 40px;
+            font-family: Inter;
+        }
+
+        .bt1 {
+            background-color: white;
+            color: black;
+            height: 40px;
+            width: 80px;
+            border-radius: 50px;
+            margin-right: 40px;
+            border: none;
+            font-family: Inter;
+        }
+
+        .bt2 {
+            background-color: black;
+            color: white;
+            height: 40px;
+            width: 80px;
+            border-radius: 50px;
+            margin-right: 40px;
+            border: none;
+            font-family: Inter;
+        }
+           
+        
+        .bt1{
+            border-radius: 40px;
+            background-color: white;
+        }
+
+        .bt2{
+            border-radius: 40px;
+            background-color: black;
+            color: white;
+        }
+        .img1{
+            margin-top: 40px;
+            height: 250px;
+            width: 250px;
+            display: flex;
+
+        }
+
+         .top {
+            width: 100%;
+            height: 800px;
+            background-image: url(uber7.jpeg);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+        }
+        h2{
+            margin-left: 20px;
+            font-size:40px;
+            margin-top: 100px;
+        
+            
+        }
+       #v1{
+            margin-left: 20px;
+            height: 30px;
+        }
+
+        .input1{
+            height: 40px;
+            width: 400px     ;
+
+        }
+
+        .input2{
+            height: 40px;
+            width: 150px     ;
+
+        }
+        select{
+          height: 40px;
+            width: 100px       
+        }
+
+          .input3{
+            height: 40px;
+            width: 100px     ;
+            background-color: black;
+            color: white;
+            border-radius: 10px;
+
+
+        }    
+        
+        .div1{
+            display: flex;
+        }
+      
+        .img2{
+            display: flex;
+            margin-top: 40px;
+            height: 250px;
+            width: 250px;
+
+        }
+
+         .division2 {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            padding: 30px;
+        }
+
+         .feed1 {
+            width: 300px;
+            height: 200px;
+        }
+
+        .feed2 {
+            font-family: Inter;
+            padding-top: 0px;
+        }
+
+        .create {
+            color: black;
+            font-family: Inter;
+            font-weight: normal;
+        }
+
+          .division3 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px;
+            font-family: Inter;
+            font-size: large;
+        }
+
+        .cities {
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+         .view{
+            margin-left: 200px;
+        }
+
+           .table1 {
+            width: 100%;
+            height: 250px;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-left: 50px;
+            font-family: Inter;
+        }
+
+         .division4 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px;
+            font-family: Inter;
+            font-size: large;
+        }
+        .countries {
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+        .table2 {
+            width: 100%;
+            height: 350px;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-left: 50px;
+            font-family: Inter;
+        }
+        
+
+          hr{
+            width: 100%;
+            height: 0px;
+            background-color:1px solid grey;
+        }  
+
+        .bimg1{
+            height: 30px;
+            width: 90px;
+           
+          
+
+        }
+        
+
+         .bimg2{
+            height: 30px;
+            width: 100px;
+            align-items: center;
+           
+
+        }
+
+         .bimg3{
+            height: 30px;
+            width: 100px;
+            
+           
+
+        }
+       
+        .select{
+            border: none;
+        }
+
+           .division5 {
+            display: flex;
+            justify-content: space-between;
+            /* align-items: center; */
+            padding: 30px;
+            font-family: Inter;
+            font-size: large;
+        }
+
+         .table3 {
+            width: 100%;
+            height: 300px;
+            border-collapse: collapse;
+            margin-top: 10px;
+           
+            font-family: Inter;
+        }
+        .div1{
+            margin-right: 20px;
+          
+         
+        }
+        .div2{
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 250px;
+            margin-right: 350px;
+            
+        }
+
+        .division6{
+            display: flex;
+            margin-left: 130px;
+            align-items: center;
+            justify-content: space-between;
+          
+        }
+        
+        
+
+        .tlogo{
+            margin-left: 20px;
+        }
+
+        .ilogo{
+            margin-left: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+   <div  class="top">
+
+   
+    <nav>
+        
+        
+        
+        <div class="parent">
+            <div>
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div  >
+                <img class="logo" src="uber-eats-seeklogo.png" alt="cjdfjfsjln" height="70px" width="80px">
+            </div>
+        </div>
+
+        <div class="parent1">
+            <div class="link"><a><b>Get a Ride</b><i class="fa-solid fa-up-right-from-square"></i></a></div>
+            <div class="login1"><button class="bt1">login</button></div>
+            <div class="sign1"><button class="bt2">sign up</button></div>
+        </div>
+        
+    </nav>
+
+    
+    <h2>Order delivery near you</h2>
+    <i id="v1" class="fa-solid fa-location-dot"></i>
+    <input class="input1"  type="text" placeholder="enter delivery address">
+    <input class="input2" type="text" placeholder="Delivery">
+    <select>
+        <option value="delivery now">now</option>
+        <option value="delivery">later</option>
+    </select>
+
+   <button class="input3">search here</button>
+    </div>
+   <div class="division2">
+        <div class="feed">
+            <img class="feed1" src="https://www.ubereats.com/_static/88d55f7112efe55f.webp" alt="no img">
+            <h1 class="feed2">Feed your employees</h1>
+            <a class="create" href="#">Create a business account</a>
+        </div>
+        <div>
+            <img class="feed1" src="https://www.ubereats.com/_static/711d51ca1b458931.webp" alt="no img">
+            <h1 class="feed2">Your restaurant,delivered</h1>
+            <a class="create" href="#">Add your restaurant</a>
+        </div>
+        <div>
+            <img class="feed1" src="https://www.ubereats.com/_static/16522a701585873b.webp" alt="no img">
+            <h1 class="feed2">Deliver with Uber Eats</h1>
+            <a class="create" href="#">Sign up to deliver</a>
+        </div>
+    </div>
+
+    
+    <div class="division3">
+        <div>
+            <h1 class="cities">Cities near me</h1>
+        </div>
+        <div>
+            <a class="view" href="#">View all 500+ cities</a>
+        </div>
+    </div>
+    
+
+      <div>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d248837.55496650637!2d77.5815168!3d12.966297599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1754577318069!5m2!1sen!2sin"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </iframe>
+    </div>
+
+    <div>
+        <table class="table1" borde height="200" width="100%">
+            <tr>
+                <td>Akron</td>
+                <td>Hart ford</td>
+                <td>Nashville</td>
+                <td>New York</td>
+            </tr>
+            <tr>
+                <td>Atlanta</td>
+                <td>Houston</td>
+                <td>Orlando</td>
+                <td>Seattle</td>
+            </tr>
+            <tr>
+                <td>Boston</td>
+                <td>Indianapolis</td>
+                <td>Philadelphia</td>
+                <td>St. Louis</td>
+            </tr>
+            <tr>
+                <td>Charlotte</td>
+                <td>Jacksonville</td>
+                <td>Pittsburgh</td>
+                <td>Tampa</td>
+            </tr>
+            <tr>
+                <td>Chicago</td>
+                <td>Los Angeles</td>
+                <td>San Diego</td>
+                <td>Washington D.C.</td>
+            </tr>
+            <tr>
+                <td>Dallas</td>
+                <td>Miami</td>
+                <td>San Francisco</td>
+                <td>Denver</td>
+            </tr> 
+        </table>
+
+        <div class="division4">
+        <h1 class="countries">Countries with Uber Eats</h1>
+        <a href="#">View all countries </a>
+    </div>
+    <div>
+        <table class="table2" height="200" width="100%">
+            <tr>
+                <td>Austria</td>
+                <td>Belgium</td>
+                <td>Canada</td>
+                <td>France</td>
+            </tr>
+            <tr>
+                <td>Germany</td>
+                <td>Italy</td>
+                <td>Netherlands</td>
+                <td>Spain</td>
+            </tr>
+            <tr>
+                <td>Switzerland</td>
+                <td>United Kingdom</td>
+                <td>United States</td>
+                <td>Australia</td>
+            </tr>
+            <tr>
+                <td>Brazil</td>
+                <td>Colombia</td>
+                <td>Mexico</td>
+                <td>New Zealand</td>
+            </tr>
+            <tr>
+                <td>Argentina</td>
+                <td>Chile</td>
+                <td>Peru</td>
+            </tr>
+            <tr>
+                <td>South Korea</td>
+                <td>Singapore</td>
+                <td>Thailand</td>
+            </tr>
+            <tr>
+                <td>Malaysia</td>
+                <td>Indonesia</td>
+                <td>Vietnam</td>
+            </tr>
+            <tr>
+                <td>United Arab Emirates</td>
+                <td>Saudi Arabia</td>
+                <td>South Africa</td>
+                
+            </tr>
+        </table>
+    </div><br><br><br>
+
+    <div class="division5">
+        <div class="div1"> <img class="bimg1" src="https://www.ubereats.com/_static/97c43f8974e6c876.svg"></div>
+        <div class="div2"><img  class="bimg2" src="https://www.ubereats.com/_static/783bb4a82e5be29e.svg">
+        <img class="bimg3" src="https://www.ubereats.com/_static/163bdc9b0f1e7c9e.png">  
+    
+     
+    </div>
+        <div>
+            <table class="table3" heght="200px" width="100%" >
+                <tr >
+                     <td><u></u></td>
+                <td>restaurant Near Me</td>
+            </tr>
+                 
+               <tr >
+                     <td>Buy Gift Card</td>
+                <td>view all cities</td>
+            </tr>
+               <tr >
+                     <td>add your restaurant</td>
+                <td>view all contries</td>
+            </tr>
+               <tr >
+                     <td>sign up to delivery</td>
+                <td>pickup near me</td>
+            </tr>
+               <tr >
+                     <td>create a bussiness account</td>
+                <td>about uber eats</td>
+            </tr>
+
+               <tr >
+                     <td>promotions</td>
+                <td>shop groceries</td>
+            </tr>
+
+            
+               <tr >
+                <td>
+                <select class="select">
+                    <option value="english">english</option>
+                     <option value="espanol">espanol</option>
+                </select>
+                </td>
+                     
+                
+            </tr>
+
+            
+
+            </table>
+        </div>
+
+        
+    </div>
+    <div class="division6">
+  <div class="div3"><img class="felogo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE35sfxSJdWaxCPUSfq5Dpzzu4BkNYcPmdAA&s" height="20px" width="30px"></div>
+  <div clas="div4"><img  class="tlogo"src="data:image/png;base64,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" height="20px" width="30px">
+
+    </div>
+  <div class="div5"><img class="ilogo" src="data:image/png;base64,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" height="20px" width="30px"></div>
+
+  <div><p>privacy policy</p></div>
+  <div><p>terms</p></div>
+  <div><p>pricing</p></div>
+  <div><p>Do not sell or share my personal information</p></div>
+  
+    </div>
+    <hr>
+    <footer>
+        <div>
+
+        </div>
+    </footer>
+</body>
+</html>
